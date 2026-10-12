@@ -1,5 +1,5 @@
 # 💫 About Me:
-I’m a Front-End Developer specializing in React, Next.js, and TypeScript, with practical experience building micro-frontend architectures for large applications. I’m currently learning Flutter and diving deeper into cross-platform development.
+I’m a Software Developer with experience in front-end development using React, Next.js, and TypeScript, back-end development with .NET, and mobile app development with Flutter. I enjoy building scalable applications and exploring modern technologies across web and mobile platforms.
 
 
 # 💻 Tech Stack:
